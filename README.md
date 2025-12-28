@@ -1,0 +1,3 @@
+TranslatePlus
+
+Vencord Plugin
